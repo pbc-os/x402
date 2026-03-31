@@ -1,4 +1,10 @@
 {
   "private": true,
-  "packageManager": "pnpm@10.7.0"
+  "packageManager": "pnpm@10.7.0",
+  "pnpm": {
+    "overrides": {
+      "axios@>=1.14.1 <1.14.2": "1.14.0",
+      "axios@>=0.30.4 <0.30.5": "0.30.3"
+    }
+  }
 }
